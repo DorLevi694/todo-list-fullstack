@@ -1,0 +1,81 @@
+# ============================================================
+# ASP.NET Core / .NET
+# ============================================================
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+.vs/
+publish/
+*.pubxml
+*.pubxml.user
+project.lock.json
+project.fragment.lock.json
+artifacts/
+**/Properties/launchSettings.json
+
+# NuGet
+*.nupkg
+*.snupkg
+.nuget/
+packages/
+
+# ============================================================
+# Angular / Node.js
+# ============================================================
+node_modules/
+dist/
+.angular/
+.cache/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Angular build cache
+.angular/cache
+
+# Environment files (keep .example files)
+.env
+.env.local
+.env.*.local
+
+# ============================================================
+# Visual Studio / IDEs
+# ============================================================
+.vs/
+*.vcxproj.filters
+*.vcxproj.user
+*.rsuser
+*.user
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Rider
+.idea/
+
+# ============================================================
+# OS generated
+# ============================================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# ============================================================
+# Test results
+# ============================================================
+coverage/
+TestResults/
+*.trx
+*.coveragexml
